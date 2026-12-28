@@ -1,12 +1,166 @@
 {
-  "generatedAt": "2026-12-28T14:07:13.012225Z",
+  "generatedAt": "2026-12-28T19:06:21.123935+00:00",
   "store": "firstmfg.myshopify.com",
   "tag": "NM-preorder",
   "timezone": "America/New_York",
   "windowDays": 30,
-  "orderCount": 1187,
-  "rowCount": 2678,
+  "orderCount": 1193,
+  "rowCount": 2691,
   "rows": [
+    {
+      "name": "239148",
+      "subtotal": "246.55",
+      "currency": "USD",
+      "createdAt": "2026-12-28T19:00:38Z",
+      "orderDate": "2026-12-28",
+      "financialStatus": "PAID",
+      "quantity": 1,
+      "lineitemName": "Free Returns on Your Order - F2B9A",
+      "lineitemPrice": "2.0",
+      "sku": "x-redo",
+      "fulfillmentStatus": "unfulfilled",
+      "inventory": 998525
+    },
+    {
+      "name": "239148",
+      "subtotal": "246.55",
+      "currency": "USD",
+      "createdAt": "2026-12-28T19:00:38Z",
+      "orderDate": "2026-12-28",
+      "financialStatus": "PAID",
+      "quantity": 1,
+      "lineitemName": "Mens Club Style Custom Vest",
+      "lineitemPrice": "200.0",
+      "sku": "",
+      "fulfillmentStatus": "unfulfilled",
+      "inventory": -305
+    },
+    {
+      "name": "239148",
+      "subtotal": "246.55",
+      "currency": "USD",
+      "createdAt": "2026-12-28T19:00:38Z",
+      "orderDate": "2026-12-28",
+      "financialStatus": "PAID",
+      "quantity": 1,
+      "lineitemName": "Crocodile Pattern Leather Belt - 42",
+      "lineitemPrice": "19.99",
+      "sku": "FIM16007-BLK-42",
+      "fulfillmentStatus": "unfulfilled",
+      "inventory": 30
+    },
+    {
+      "name": "239148",
+      "subtotal": "246.55",
+      "currency": "USD",
+      "createdAt": "2026-12-28T19:00:38Z",
+      "orderDate": "2026-12-28",
+      "financialStatus": "PAID",
+      "quantity": 1,
+      "lineitemName": "Fire Blade Men's Motorcycle Leather Gloves - Black / S",
+      "lineitemPrice": "24.99",
+      "sku": "FI153GEL-BLK-S",
+      "fulfillmentStatus": "unfulfilled",
+      "inventory": 15
+    },
+    {
+      "name": "239142",
+      "subtotal": "25.0",
+      "currency": "USD",
+      "createdAt": "2026-12-28T18:43:08Z",
+      "orderDate": "2026-12-28",
+      "financialStatus": "PAID",
+      "quantity": 1,
+      "lineitemName": "Gift Card - $25.00 Card",
+      "lineitemPrice": "25.0",
+      "sku": "",
+      "fulfillmentStatus": "fulfilled",
+      "inventory": -21
+    },
+    {
+      "name": "239141",
+      "subtotal": "192.1",
+      "currency": "USD",
+      "createdAt": "2026-12-28T18:40:36Z",
+      "orderDate": "2026-12-28",
+      "financialStatus": "PAID",
+      "quantity": 1,
+      "lineitemName": "Free Returns on Your Order - I2K6X",
+      "lineitemPrice": "4.0",
+      "sku": "x-redo",
+      "fulfillmentStatus": "unfulfilled",
+      "inventory": 999858
+    },
+    {
+      "name": "239141",
+      "subtotal": "192.1",
+      "currency": "USD",
+      "createdAt": "2026-12-28T18:40:36Z",
+      "orderDate": "2026-12-28",
+      "financialStatus": "PAID",
+      "quantity": 1,
+      "lineitemName": "Nancy - Women's Moto Bomber Leather Jacket - Black Cognac / L",
+      "lineitemPrice": "189.99",
+      "sku": "FIL121CMB-BKCG-L",
+      "fulfillmentStatus": "unfulfilled",
+      "inventory": 1
+    },
+    {
+      "name": "239128",
+      "subtotal": "133.65",
+      "currency": "USD",
+      "createdAt": "2026-12-28T17:41:48Z",
+      "orderDate": "2026-12-28",
+      "financialStatus": "PAID",
+      "quantity": 1,
+      "lineitemName": "Unbeatable Men's Motorcycle Leather Vest - Black / L",
+      "lineitemPrice": "134.99",
+      "sku": "FIM676CDM-BLK-L",
+      "fulfillmentStatus": "unfulfilled",
+      "inventory": 0
+    },
+    {
+      "name": "239126",
+      "subtotal": "141.6",
+      "currency": "USD",
+      "createdAt": "2026-12-28T17:19:34Z",
+      "orderDate": "2026-12-28",
+      "financialStatus": "PAID",
+      "quantity": 1,
+      "lineitemName": "Free Returns on Your Order - Q3G2O",
+      "lineitemPrice": "3.0",
+      "sku": "x-redo",
+      "fulfillmentStatus": "fulfilled",
+      "inventory": 999331
+    },
+    {
+      "name": "239126",
+      "subtotal": "141.6",
+      "currency": "USD",
+      "createdAt": "2026-12-28T17:19:34Z",
+      "orderDate": "2026-12-28",
+      "financialStatus": "PAID",
+      "quantity": 1,
+      "lineitemName": "Patriot Chaps with Snap Out Liner - Unisex - Brown Beige / XL",
+      "lineitemPrice": "139.99",
+      "sku": "FIM840CDM-BRNB-XL",
+      "fulfillmentStatus": "unfulfilled",
+      "inventory": 0
+    },
+    {
+      "name": "239108",
+      "subtotal": "139.99",
+      "currency": "USD",
+      "createdAt": "2026-12-28T14:47:02Z",
+      "orderDate": "2026-12-28",
+      "financialStatus": "PAID",
+      "quantity": 1,
+      "lineitemName": "Patriot Chaps with Snap Out Liner - Unisex - Brown Beige / XL",
+      "lineitemPrice": "139.99",
+      "sku": "FIM840CDM-BRNB-XL",
+      "fulfillmentStatus": "unfulfilled",
+      "inventory": 0
+    },
     {
       "name": "239089",
       "subtotal": "139.99",
@@ -103,7 +257,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "239061",
@@ -117,7 +271,7 @@
       "lineitemPrice": "200.0",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "239061",
@@ -145,7 +299,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "239060",
@@ -215,7 +369,7 @@
       "lineitemPrice": "18.99",
       "sku": "FI132GEL-BLK-L",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 80
+      "inventory": 79
     },
     {
       "name": "239046",
@@ -285,7 +439,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "239004",
@@ -341,7 +495,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "238998",
@@ -351,7 +505,7 @@
       "orderDate": "2026-12-27",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Blue Black / 3XL",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Blue Black / 3XL",
       "lineitemPrice": "19.99",
       "sku": "FIM418RFNL-BLUBK-3XL",
       "fulfillmentStatus": "unfulfilled",
@@ -365,7 +519,7 @@
       "orderDate": "2026-12-27",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Buffalo Red / 3XL",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Buffalo Red / 3XL",
       "lineitemPrice": "19.99",
       "sku": "FIM418RFNL-BUFRD-3XL",
       "fulfillmentStatus": "unfulfilled",
@@ -379,7 +533,7 @@
       "orderDate": "2026-12-27",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Men\u2019s Major League Motorcycle T-Shirt - BLACK / 4XL",
+      "lineitemName": "Men’s Major League Motorcycle T-Shirt - BLACK / 4XL",
       "lineitemPrice": "15.99",
       "sku": "FIT-007",
       "fulfillmentStatus": "unfulfilled",
@@ -467,7 +621,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "238982",
@@ -481,7 +635,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "238982",
@@ -509,7 +663,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "238981",
@@ -579,7 +733,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "238952",
@@ -631,7 +785,7 @@
       "orderDate": "2026-12-27",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / M",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / M",
       "lineitemPrice": "249.99",
       "sku": "FIM275CDMZ-BLK-M",
       "fulfillmentStatus": "unfulfilled",
@@ -649,7 +803,7 @@
       "lineitemPrice": "3.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999883
+      "inventory": 999881
     },
     {
       "name": "238944",
@@ -705,7 +859,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "238924",
@@ -789,7 +943,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "238913",
@@ -929,7 +1083,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "238874",
@@ -1027,7 +1181,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "238836",
@@ -1055,7 +1209,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "238833",
@@ -1083,7 +1237,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "238832",
@@ -1097,7 +1251,7 @@
       "lineitemPrice": "9.99",
       "sku": "FI132GEL-BLK-XL",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 445
+      "inventory": 441
     },
     {
       "name": "238832",
@@ -1139,7 +1293,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "238831",
@@ -1265,7 +1419,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "238802",
@@ -1321,7 +1475,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "238797",
@@ -1447,7 +1601,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "238771",
@@ -1527,7 +1681,7 @@
       "orderDate": "2026-12-26",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Tactical Emerald Men\u2019s Motorcycle Leather Vest - BLACK/GREEN / XL",
+      "lineitemName": "Tactical Emerald Men’s Motorcycle Leather Vest - BLACK/GREEN / XL",
       "lineitemPrice": "179.99",
       "sku": "CUS645LTH-04-BLKGR-XL",
       "fulfillmentStatus": "unfulfilled",
@@ -1545,7 +1699,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "238750",
@@ -1685,7 +1839,7 @@
       "lineitemPrice": "18.99",
       "sku": "FI132GEL-BLK-L",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 80
+      "inventory": 79
     },
     {
       "name": "238745",
@@ -1699,7 +1853,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "238745",
@@ -1895,7 +2049,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "238717",
@@ -1950,7 +2104,7 @@
       "lineitemName": "Vendetta Men's Motorcycle Leather Jacket - Black Olive / M",
       "lineitemPrice": "214.99",
       "sku": "FIM276SDTZ-BLKOLV-M",
-      "fulfillmentStatus": "unfulfilled",
+      "fulfillmentStatus": "fulfilled",
       "inventory": 0
     },
     {
@@ -1993,7 +2147,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "238677",
@@ -2035,7 +2189,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "238656",
@@ -2101,7 +2255,7 @@
       "orderDate": "2026-12-25",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / XXL",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / XXL",
       "lineitemPrice": "249.99",
       "sku": "FIM275CDMZ-BLK-XXL",
       "fulfillmentStatus": "unfulfilled",
@@ -2129,10 +2283,10 @@
       "orderDate": "2026-12-25",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Redstrike Men\u2019s Motorcycle Leather Jacket - RED/BLACK / L",
+      "lineitemName": "Redstrike Men’s Motorcycle Leather Jacket - RED/BLACK / L",
       "lineitemPrice": "249.99",
       "sku": "CUS2037CDM-RBK-L",
-      "fulfillmentStatus": "unfulfilled",
+      "fulfillmentStatus": "fulfilled",
       "inventory": 0
     },
     {
@@ -2188,7 +2342,7 @@
       "lineitemName": "Fillmore Men's Croc-Embossed Leather Motorcycle Jacket - Black / M",
       "lineitemPrice": "279.99",
       "sku": "FIM208CRCZ-BLK-M",
-      "fulfillmentStatus": "unfulfilled",
+      "fulfillmentStatus": "fulfilled",
       "inventory": 0
     },
     {
@@ -2217,7 +2371,7 @@
       "lineitemPrice": "259.99",
       "sku": "FIM289CMB-BLKWH-XS",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": -1
+      "inventory": 0
     },
     {
       "name": "238629",
@@ -2230,7 +2384,7 @@
       "lineitemName": "Ghost Men's Gloves - Black / L",
       "lineitemPrice": "19.99",
       "sku": "FI137GEL-BLK-L",
-      "fulfillmentStatus": "unfulfilled",
+      "fulfillmentStatus": "fulfilled",
       "inventory": 0
     },
     {
@@ -2272,7 +2426,7 @@
       "lineitemName": "Blaster Men's Leather Motorcycle Vest - Black / L",
       "lineitemPrice": "104.99",
       "sku": "FMM690BSF-BLK-L",
-      "fulfillmentStatus": "unfulfilled",
+      "fulfillmentStatus": "fulfilled",
       "inventory": 7
     },
     {
@@ -2287,7 +2441,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "238626",
@@ -2342,7 +2496,7 @@
       "lineitemName": "Vendetta Men's Motorcycle Leather Jacket - Black Olive / XL",
       "lineitemPrice": "214.99",
       "sku": "FIM276SDTZ-BLKOLV-XL",
-      "fulfillmentStatus": "unfulfilled",
+      "fulfillmentStatus": "fulfilled",
       "inventory": 0
     },
     {
@@ -2371,7 +2525,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "238591",
@@ -2384,7 +2538,7 @@
       "lineitemName": "Upside Moto Mesh Men's Motorcycle Vest - Black / XXL",
       "lineitemPrice": "49.99",
       "sku": "FIM653MESH-BBLK-XXL",
-      "fulfillmentStatus": "unfulfilled",
+      "fulfillmentStatus": "fulfilled",
       "inventory": 25
     },
     {
@@ -2427,7 +2581,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "238576",
@@ -2539,7 +2693,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "238552",
@@ -2553,7 +2707,7 @@
       "lineitemPrice": "200.0",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "238552",
@@ -2581,7 +2735,7 @@
       "lineitemPrice": "200.0",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "238552",
@@ -2595,7 +2749,7 @@
       "lineitemPrice": "200.0",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "238552",
@@ -2609,7 +2763,7 @@
       "lineitemPrice": "200.0",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "238547",
@@ -2637,7 +2791,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "238544",
@@ -2647,7 +2801,7 @@
       "orderDate": "2026-12-25",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Men\u2019s Major League Motorcycle T-Shirt - OLIVE GREEN / L",
+      "lineitemName": "Men’s Major League Motorcycle T-Shirt - OLIVE GREEN / L",
       "lineitemPrice": "15.99",
       "sku": "FIT-007",
       "fulfillmentStatus": "unfulfilled",
@@ -2721,7 +2875,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "238543",
@@ -2763,7 +2917,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "238537",
@@ -2791,7 +2945,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "238523",
@@ -2804,7 +2958,7 @@
       "lineitemName": "Vendetta Men's Motorcycle Leather Jacket - Black Olive / L",
       "lineitemPrice": "214.99",
       "sku": "FIM276SDTZ-BLKOLV-L",
-      "fulfillmentStatus": "unfulfilled",
+      "fulfillmentStatus": "fulfilled",
       "inventory": 0
     },
     {
@@ -2875,7 +3029,7 @@
       "lineitemPrice": "124.99",
       "sku": "FIM833CFD-BLK-32",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 0
+      "inventory": 1
     },
     {
       "name": "238507",
@@ -2888,7 +3042,7 @@
       "lineitemName": "Milestone - Men's Leather Motorcycle Shirt - Black / XL",
       "lineitemPrice": "119.99",
       "sku": "FIM403ES-BLK-XL",
-      "fulfillmentStatus": "unfulfilled",
+      "fulfillmentStatus": "fulfilled",
       "inventory": 56
     },
     {
@@ -2903,7 +3057,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "238502",
@@ -2987,7 +3141,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "238499",
@@ -3043,7 +3197,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "238480",
@@ -3169,7 +3323,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "238465",
@@ -3210,7 +3364,7 @@
       "lineitemName": "Vendetta Men's Motorcycle Leather Jacket - Black Olive / L",
       "lineitemPrice": "107.5",
       "sku": "FIM276SDTZ-BLKOLV-L",
-      "fulfillmentStatus": "unfulfilled",
+      "fulfillmentStatus": "fulfilled",
       "inventory": 0
     },
     {
@@ -3239,7 +3393,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "238431",
@@ -3252,7 +3406,7 @@
       "lineitemName": "Lowside Men's Motorcycle Denim Vest (Blue) - Blue Denim / XL",
       "lineitemPrice": "69.99",
       "sku": "FIM659DM-BLU-XL",
-      "fulfillmentStatus": "unfulfilled",
+      "fulfillmentStatus": "fulfilled",
       "inventory": 0
     },
     {
@@ -3267,7 +3421,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "238428",
@@ -3280,7 +3434,7 @@
       "lineitemName": "Roadster - Men's Motorcycle Gloves - Black / L",
       "lineitemPrice": "9.99",
       "sku": "FI160GL-BLK-L",
-      "fulfillmentStatus": "unfulfilled",
+      "fulfillmentStatus": "fulfilled",
       "inventory": 1088
     },
     {
@@ -3294,7 +3448,7 @@
       "lineitemName": "SMALL TRUCKER - Vegetable Tanned Leather Wallet - FOREST GREEN / Chrome",
       "lineitemPrice": "15.99",
       "sku": "FIW9002-FGRN-SML",
-      "fulfillmentStatus": "unfulfilled",
+      "fulfillmentStatus": "fulfilled",
       "inventory": 0
     },
     {
@@ -3308,7 +3462,7 @@
       "lineitemName": "Get Back Whip - GREY GREY / STRD",
       "lineitemPrice": "9.99",
       "sku": "WHIPS-GRY-STRD",
-      "fulfillmentStatus": "unfulfilled",
+      "fulfillmentStatus": "fulfilled",
       "inventory": 43
     },
     {
@@ -3323,7 +3477,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "238421",
@@ -3336,7 +3490,7 @@
       "lineitemName": "Commuter Men's Motorcycle Leather Jacket - Black / L",
       "lineitemPrice": "214.99",
       "sku": "FIM277CDMZ-BLK-L",
-      "fulfillmentStatus": "unfulfilled",
+      "fulfillmentStatus": "fulfilled",
       "inventory": 0
     },
     {
@@ -3364,7 +3518,7 @@
       "lineitemName": "Wrath Men's Motorcycle Leather Jacket - Brown / L",
       "lineitemPrice": "219.99",
       "sku": "FIM287CDMZ-BRN-L",
-      "fulfillmentStatus": "unfulfilled",
+      "fulfillmentStatus": "fulfilled",
       "inventory": 0
     },
     {
@@ -3393,7 +3547,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "238406",
@@ -3463,7 +3617,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "238393",
@@ -3532,7 +3686,7 @@
       "lineitemName": "Bonnie - Women's Motorcycle Leather Vest - Diamond Quilt - Black / M",
       "lineitemPrice": "124.99",
       "sku": "FIL588CDM-BBLK-M",
-      "fulfillmentStatus": "unfulfilled",
+      "fulfillmentStatus": "fulfilled",
       "inventory": 0
     },
     {
@@ -3546,7 +3700,7 @@
       "lineitemName": "Upside Men's Club Style Leather Vest - Orange / XL",
       "lineitemPrice": "134.99",
       "sku": "FIM653QLT-BLKOG-XL",
-      "fulfillmentStatus": "unfulfilled",
+      "fulfillmentStatus": "fulfilled",
       "inventory": 25
     },
     {
@@ -3644,7 +3798,7 @@
       "lineitemName": "Route 66 Men's Striped Leather Motorcycle Jacket - Black & White / 3XL",
       "lineitemPrice": "279.99",
       "sku": "FIM289CMB-BLKWH-3XL",
-      "fulfillmentStatus": "unfulfilled",
+      "fulfillmentStatus": "fulfilled",
       "inventory": 0
     },
     {
@@ -3701,7 +3855,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "238335",
@@ -3711,7 +3865,7 @@
       "orderDate": "2026-12-24",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / XL",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / XL",
       "lineitemPrice": "249.99",
       "sku": "FIM275CDMZ-BLK-XL",
       "fulfillmentStatus": "unfulfilled",
@@ -3719,7 +3873,7 @@
     },
     {
       "name": "238326",
-      "subtotal": "124.99",
+      "subtotal": "249.98",
       "currency": "USD",
       "createdAt": "2026-12-24T14:27:42Z",
       "orderDate": "2026-12-24",
@@ -3728,6 +3882,20 @@
       "lineitemName": "Rockin - Men's Motorcycle Leather Vest - Black / L",
       "lineitemPrice": "124.99",
       "sku": "FIM681CDM-BLK-L",
+      "fulfillmentStatus": "fulfilled",
+      "inventory": 0
+    },
+    {
+      "name": "238326",
+      "subtotal": "249.98",
+      "currency": "USD",
+      "createdAt": "2026-12-24T14:27:42Z",
+      "orderDate": "2026-12-24",
+      "financialStatus": "PAID",
+      "quantity": 1,
+      "lineitemName": "Rockin - Men's Motorcycle Leather Vest - Black / XL",
+      "lineitemPrice": "124.99",
+      "sku": "FIM681CDM-BLK-XL",
       "fulfillmentStatus": "unfulfilled",
       "inventory": 0
     },
@@ -3785,7 +3953,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "238322",
@@ -3827,7 +3995,7 @@
       "lineitemPrice": "2.75",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999632
+      "inventory": 999630
     },
     {
       "name": "238311",
@@ -3841,7 +4009,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "238311",
@@ -3869,7 +4037,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "238305",
@@ -3939,7 +4107,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "238285",
@@ -3967,7 +4135,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "238268",
@@ -3995,7 +4163,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "238264",
@@ -4135,7 +4303,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "238252",
@@ -4191,7 +4359,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "238200",
@@ -4247,7 +4415,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "238194",
@@ -4261,7 +4429,7 @@
       "lineitemPrice": "9.99",
       "sku": "FI132GEL-BLK-XL",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 445
+      "inventory": 441
     },
     {
       "name": "238181",
@@ -4275,7 +4443,7 @@
       "lineitemPrice": "2.75",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999632
+      "inventory": 999630
     },
     {
       "name": "238181",
@@ -4331,7 +4499,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "238162",
@@ -4383,7 +4551,7 @@
       "orderDate": "2026-12-23",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / XL",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / XL",
       "lineitemPrice": "249.99",
       "sku": "FIM275CDMZ-BLK-XL",
       "fulfillmentStatus": "unfulfilled",
@@ -4471,7 +4639,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "238137",
@@ -4569,7 +4737,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "238110",
@@ -4621,7 +4789,7 @@
       "orderDate": "2026-12-23",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Road Hawk - Men\u2019s Quilted Leather Motorcycle Vest - 4XL",
+      "lineitemName": "Road Hawk - Men’s Quilted Leather Motorcycle Vest - 4XL",
       "lineitemPrice": "219.99",
       "sku": "196826",
       "fulfillmentStatus": "unfulfilled",
@@ -4681,7 +4849,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "238078",
@@ -4719,7 +4887,7 @@
       "orderDate": "2026-12-23",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Buffalo Red / M",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Buffalo Red / M",
       "lineitemPrice": "19.99",
       "sku": "FIM418RFNL-BUFRD-M",
       "fulfillmentStatus": "unfulfilled",
@@ -4905,7 +5073,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "238052",
@@ -4947,7 +5115,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "238036",
@@ -4989,7 +5157,7 @@
       "lineitemPrice": "43.99",
       "sku": "LH88KIT",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 3549
+      "inventory": 3615
     },
     {
       "name": "238036",
@@ -5087,7 +5255,7 @@
       "lineitemPrice": "19.99",
       "sku": "FI132GEL-BLK-M",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 42
+      "inventory": 41
     },
     {
       "name": "238033",
@@ -5115,7 +5283,7 @@
       "lineitemPrice": "240.0",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "238033",
@@ -5171,7 +5339,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "238027",
@@ -5255,7 +5423,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "238020",
@@ -5353,7 +5521,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "238001",
@@ -5465,7 +5633,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "237976",
@@ -5703,7 +5871,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "237912",
@@ -5801,7 +5969,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "237893",
@@ -5895,7 +6063,7 @@
       "orderDate": "2026-12-21",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Rosie Women\u2019s Motorcycle Leather Vest - Black / XL",
+      "lineitemName": "Rosie Women’s Motorcycle Leather Vest - Black / XL",
       "lineitemPrice": "139.99",
       "sku": "CUS5010LTH-BLK-XL",
       "fulfillmentStatus": "unfulfilled",
@@ -5913,7 +6081,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "237863",
@@ -5945,7 +6113,7 @@
     },
     {
       "name": "237860",
-      "subtotal": "107.24",
+      "subtotal": "212.23",
       "currency": "USD",
       "createdAt": "2026-12-22T00:09:32Z",
       "orderDate": "2026-12-21",
@@ -5955,11 +6123,11 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "237860",
-      "subtotal": "107.24",
+      "subtotal": "212.23",
       "currency": "USD",
       "createdAt": "2026-12-22T00:09:32Z",
       "orderDate": "2026-12-21",
@@ -5968,8 +6136,22 @@
       "lineitemName": "Hunt Club Motorcycle Leather Canvas Vest Grey - Grey / XXL",
       "lineitemPrice": "104.99",
       "sku": "FIM664CNVQ-BLKGRY-XXL",
-      "fulfillmentStatus": "unfulfilled",
+      "fulfillmentStatus": "fulfilled",
       "inventory": 0
+    },
+    {
+      "name": "237860",
+      "subtotal": "212.23",
+      "currency": "USD",
+      "createdAt": "2026-12-22T00:09:32Z",
+      "orderDate": "2026-12-21",
+      "financialStatus": "PAID",
+      "quantity": 1,
+      "lineitemName": "Hunt Club Motorcycle Leather Canvas Vest Grey - Grey / 3XL",
+      "lineitemPrice": "114.99",
+      "sku": "FIM664CNVQ-BLKGRY-3XL",
+      "fulfillmentStatus": "unfulfilled",
+      "inventory": 1
     },
     {
       "name": "237853",
@@ -6109,7 +6291,7 @@
       "lineitemPrice": "200.0",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "237827",
@@ -6193,7 +6375,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "237798",
@@ -6231,7 +6413,7 @@
       "orderDate": "2026-12-21",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / M",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / M",
       "lineitemPrice": "249.99",
       "sku": "FIM275CDMZ-BLK-M",
       "fulfillmentStatus": "unfulfilled",
@@ -6249,7 +6431,7 @@
       "lineitemPrice": "2.75",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999632
+      "inventory": 999630
     },
     {
       "name": "237785",
@@ -6319,7 +6501,7 @@
       "lineitemPrice": "9.99",
       "sku": "FI132GEL-BLK-XL",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 445
+      "inventory": 441
     },
     {
       "name": "237770",
@@ -6487,7 +6669,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "237753",
@@ -6613,7 +6795,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "237739",
@@ -6655,7 +6837,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "237724",
@@ -6739,7 +6921,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "237661",
@@ -6893,7 +7075,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "237637",
@@ -7019,7 +7201,7 @@
       "lineitemPrice": "200.0",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "237612",
@@ -7075,7 +7257,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "237568",
@@ -7103,7 +7285,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "237565",
@@ -7155,7 +7337,7 @@
       "orderDate": "2026-12-20",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Olive Gray / 5XL",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Olive Gray / 5XL",
       "lineitemPrice": "19.99",
       "sku": "FIM418RFNL-OLVGR-5XL",
       "fulfillmentStatus": "fulfilled",
@@ -7187,7 +7369,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "237540",
@@ -7243,7 +7425,7 @@
       "lineitemPrice": "200.0",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "237534",
@@ -7271,7 +7453,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "237534",
@@ -7313,7 +7495,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "237520",
@@ -7397,7 +7579,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "237490",
@@ -7439,7 +7621,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "237486",
@@ -7467,7 +7649,7 @@
       "lineitemPrice": "9.99",
       "sku": "FIMB16005-BLK-38",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 141
+      "inventory": 140
     },
     {
       "name": "237484",
@@ -7481,7 +7663,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "237484",
@@ -7523,7 +7705,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "237474",
@@ -7565,7 +7747,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "237467",
@@ -7649,7 +7831,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "237459",
@@ -7677,7 +7859,7 @@
       "lineitemPrice": "3.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999883
+      "inventory": 999881
     },
     {
       "name": "237447",
@@ -7845,7 +8027,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "237409",
@@ -7985,7 +8167,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "237366",
@@ -8027,7 +8209,7 @@
       "lineitemPrice": "2.75",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999632
+      "inventory": 999630
     },
     {
       "name": "237363",
@@ -8055,7 +8237,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "237355",
@@ -8111,7 +8293,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "237321",
@@ -8139,7 +8321,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "237320",
@@ -8195,7 +8377,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "237282",
@@ -8251,7 +8433,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "237258",
@@ -8303,7 +8485,7 @@
       "orderDate": "2026-12-18",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Buffalo Red / 3XL",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Buffalo Red / 3XL",
       "lineitemPrice": "0.0",
       "sku": "FIM418RFNL-BUFRD-3XL",
       "fulfillmentStatus": "unfulfilled",
@@ -8359,7 +8541,7 @@
       "orderDate": "2026-12-18",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Bloodline - Men\u2019s Red Dragon Leather Motorcycle Vest - XL",
+      "lineitemName": "Bloodline - Men’s Red Dragon Leather Motorcycle Vest - XL",
       "lineitemPrice": "0.0",
       "sku": "195454",
       "fulfillmentStatus": "unfulfilled",
@@ -8475,7 +8657,7 @@
       "lineitemPrice": "89.95",
       "sku": "C6O-PHG",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 188
+      "inventory": 185
     },
     {
       "name": "237178",
@@ -8489,7 +8671,7 @@
       "lineitemPrice": "200.0",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "237178",
@@ -8517,7 +8699,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "237175",
@@ -8559,7 +8741,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "237169",
@@ -8629,7 +8811,7 @@
       "lineitemPrice": "134.99",
       "sku": "FIM216CSL-BLK-M",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 17
+      "inventory": 16
     },
     {
       "name": "237126",
@@ -8657,7 +8839,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "237118",
@@ -8685,7 +8867,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "237107",
@@ -8727,7 +8909,7 @@
       "lineitemPrice": "124.99",
       "sku": "FIM840CDD-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 21
+      "inventory": 20
     },
     {
       "name": "237103",
@@ -8793,7 +8975,7 @@
       "orderDate": "2026-12-17",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Kingsnake Men\u2019s Motorcycle Leather Vest - BLACK GOLD / L",
+      "lineitemName": "Kingsnake Men’s Motorcycle Leather Vest - BLACK GOLD / L",
       "lineitemPrice": "179.99",
       "sku": "CUS6037CDM-BLKGL-L",
       "fulfillmentStatus": "fulfilled",
@@ -8825,7 +9007,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "237090",
@@ -8895,7 +9077,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "237065",
@@ -9003,7 +9185,7 @@
       "orderDate": "2026-12-17",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / 3XL",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / 3XL",
       "lineitemPrice": "259.99",
       "sku": "FIM275CDMZ-BLK-3XL",
       "fulfillmentStatus": "unfulfilled",
@@ -9189,7 +9371,7 @@
       "lineitemPrice": "200.0",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "236984",
@@ -9203,7 +9385,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "236984",
@@ -9269,7 +9451,7 @@
       "orderDate": "2026-12-17",
       "financialStatus": "PARTIALLY_REFUNDED",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Black White / M",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Black White / M",
       "lineitemPrice": "9.99",
       "sku": "FIM418RFNL-BKWH-M",
       "fulfillmentStatus": "fulfilled",
@@ -9283,7 +9465,7 @@
       "orderDate": "2026-12-17",
       "financialStatus": "PARTIALLY_REFUNDED",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Olive Gray / M",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Olive Gray / M",
       "lineitemPrice": "13.99",
       "sku": "FIM418RFNL-OLVGR-M",
       "fulfillmentStatus": "fulfilled",
@@ -9315,7 +9497,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "236967",
@@ -9343,7 +9525,7 @@
       "lineitemPrice": "134.99",
       "sku": "FIM653QLT-BBLK-M",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 18
+      "inventory": 16
     },
     {
       "name": "236955",
@@ -9385,7 +9567,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "236945",
@@ -9469,7 +9651,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "236934",
@@ -9483,7 +9665,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "236934",
@@ -9553,7 +9735,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "236902",
@@ -9609,7 +9791,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "236882",
@@ -9633,7 +9815,7 @@
       "orderDate": "2026-12-16",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Men\u2019s Major League Motorcycle T-Shirt - BLUE / XL",
+      "lineitemName": "Men’s Major League Motorcycle T-Shirt - BLUE / XL",
       "lineitemPrice": "15.99",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
@@ -9745,7 +9927,7 @@
       "orderDate": "2026-12-16",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / L",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / L",
       "lineitemPrice": "249.99",
       "sku": "FIM275CDMZ-BLK-L",
       "fulfillmentStatus": "unfulfilled",
@@ -9777,7 +9959,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "236828",
@@ -9959,7 +10141,7 @@
       "lineitemPrice": "0.0",
       "sku": "FIL185SDMZ-BLK-S",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 4
+      "inventory": 3
     },
     {
       "name": "232740-EXC",
@@ -10015,7 +10197,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "236743",
@@ -10043,7 +10225,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "236741",
@@ -10183,7 +10365,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "236672",
@@ -10281,7 +10463,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "236645",
@@ -10295,7 +10477,7 @@
       "lineitemPrice": "19.99",
       "sku": "FI132GEL-BLK-L",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 80
+      "inventory": 79
     },
     {
       "name": "236645",
@@ -10333,7 +10515,7 @@
       "orderDate": "2026-12-15",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Tactical Emerald Men\u2019s Motorcycle Leather Vest - BLACK/GREEN / L",
+      "lineitemName": "Tactical Emerald Men’s Motorcycle Leather Vest - BLACK/GREEN / L",
       "lineitemPrice": "179.99",
       "sku": "CUS645LTH-04-BLKGR-L",
       "fulfillmentStatus": "unfulfilled",
@@ -10351,7 +10533,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "236632",
@@ -10393,7 +10575,7 @@
       "lineitemPrice": "2.75",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999632
+      "inventory": 999630
     },
     {
       "name": "236626",
@@ -10407,7 +10589,7 @@
       "lineitemPrice": "134.99",
       "sku": "FIM216CSL-BLK-XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 13
+      "inventory": 12
     },
     {
       "name": "236623",
@@ -10421,7 +10603,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "236623",
@@ -10477,7 +10659,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "236600",
@@ -10519,7 +10701,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "236584",
@@ -10659,7 +10841,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "236558",
@@ -10729,7 +10911,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "236553",
@@ -10771,7 +10953,7 @@
       "lineitemPrice": "19.99",
       "sku": "FI132GEL-BLK-M",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 42
+      "inventory": 41
     },
     {
       "name": "236532",
@@ -10869,7 +11051,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "236508",
@@ -11009,7 +11191,7 @@
       "lineitemPrice": "3.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999883
+      "inventory": 999881
     },
     {
       "name": "236453",
@@ -11079,7 +11261,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "236444",
@@ -11107,7 +11289,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "236437",
@@ -11149,7 +11331,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "236429",
@@ -11163,7 +11345,7 @@
       "lineitemPrice": "2.75",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999632
+      "inventory": 999630
     },
     {
       "name": "236429",
@@ -11191,7 +11373,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "236423",
@@ -11219,7 +11401,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "236416",
@@ -11289,7 +11471,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "236403",
@@ -11331,7 +11513,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "236389",
@@ -11373,7 +11555,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "236386",
@@ -11429,7 +11611,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "236357",
@@ -11485,7 +11667,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "236346",
@@ -11499,7 +11681,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "236346",
@@ -11569,7 +11751,7 @@
       "lineitemPrice": "67.5",
       "sku": "FIM216CSL-BLK-M",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 17
+      "inventory": 16
     },
     {
       "name": "236339",
@@ -11639,7 +11821,7 @@
       "lineitemPrice": "2.75",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999632
+      "inventory": 999630
     },
     {
       "name": "236333",
@@ -11667,7 +11849,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "236332",
@@ -11709,7 +11891,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "236330",
@@ -11751,7 +11933,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "236319",
@@ -11807,7 +11989,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "236310",
@@ -11947,7 +12129,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "236296",
@@ -11989,7 +12171,7 @@
       "lineitemPrice": "29.99",
       "sku": "LHSUEDEKIT66",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 116
+      "inventory": 90
     },
     {
       "name": "236285",
@@ -12045,7 +12227,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "236271",
@@ -12129,7 +12311,7 @@
       "lineitemPrice": "200.0",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "236266",
@@ -12143,7 +12325,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "236266",
@@ -12209,7 +12391,7 @@
       "orderDate": "2026-12-12",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / XXL",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / XXL",
       "lineitemPrice": "249.99",
       "sku": "FIM275CDMZ-BLK-XXL",
       "fulfillmentStatus": "unfulfilled",
@@ -12241,7 +12423,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "236235",
@@ -12283,7 +12465,7 @@
       "lineitemPrice": "107.5",
       "sku": "FIM277CVZ-BRN-M",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 9
+      "inventory": 8
     },
     {
       "name": "236219",
@@ -12297,7 +12479,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "236219",
@@ -12395,7 +12577,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "236201",
@@ -12419,7 +12601,7 @@
       "orderDate": "2026-12-12",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Rosie Women\u2019s Motorcycle Leather Vest - Black / 3XL",
+      "lineitemName": "Rosie Women’s Motorcycle Leather Vest - Black / 3XL",
       "lineitemPrice": "139.99",
       "sku": "CUS5010LTH-BLK-3XL",
       "fulfillmentStatus": "unfulfilled",
@@ -12549,7 +12731,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "236174",
@@ -12605,7 +12787,7 @@
       "lineitemPrice": "2.75",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999632
+      "inventory": 999630
     },
     {
       "name": "236159",
@@ -12671,7 +12853,7 @@
       "orderDate": "2026-12-11",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / XXL",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / XXL",
       "lineitemPrice": "125.0",
       "sku": "FIM275CDMZ-BLK-XXL",
       "fulfillmentStatus": "unfulfilled",
@@ -12685,7 +12867,7 @@
       "orderDate": "2026-12-11",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Black White / XXL",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Black White / XXL",
       "lineitemPrice": "20.88",
       "sku": "FIM418RFNL-BKWH-XXL",
       "fulfillmentStatus": "unfulfilled",
@@ -12717,7 +12899,7 @@
       "lineitemPrice": "200.4",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "236105",
@@ -12745,7 +12927,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "236101",
@@ -12811,7 +12993,7 @@
       "orderDate": "2026-12-11",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / L",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / L",
       "lineitemPrice": "249.99",
       "sku": "FIM275CDMZ-BLK-L",
       "fulfillmentStatus": "unfulfilled",
@@ -12829,7 +13011,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "236099",
@@ -12885,7 +13067,7 @@
       "lineitemPrice": "200.0",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "236090",
@@ -12937,7 +13119,7 @@
       "orderDate": "2026-12-11",
       "financialStatus": "PARTIALLY_PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / XL",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / XL",
       "lineitemPrice": "253.98",
       "sku": "FIM275CDMZ-BLK-XL",
       "fulfillmentStatus": "fulfilled",
@@ -12951,7 +13133,7 @@
       "orderDate": "2026-12-11",
       "financialStatus": "PARTIALLY_PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / L",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / L",
       "lineitemPrice": "254.06",
       "sku": "FIM275CDMZ-BLK-L",
       "fulfillmentStatus": "unfulfilled",
@@ -13039,7 +13221,7 @@
       "lineitemPrice": "214.99",
       "sku": "FIM277CVZ-BRN-M",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 9
+      "inventory": 8
     },
     {
       "name": "236073",
@@ -13053,7 +13235,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "236072",
@@ -13067,7 +13249,7 @@
       "lineitemPrice": "3.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999883
+      "inventory": 999881
     },
     {
       "name": "236072",
@@ -13081,7 +13263,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "236072",
@@ -13109,7 +13291,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "236070",
@@ -13137,7 +13319,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "236061",
@@ -13165,7 +13347,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "236058",
@@ -13207,7 +13389,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "236054",
@@ -13375,7 +13557,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "236002",
@@ -13417,7 +13599,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "236000",
@@ -13459,7 +13641,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235998",
@@ -13515,7 +13697,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "235976",
@@ -13529,7 +13711,7 @@
       "lineitemPrice": "204.99",
       "sku": "FIM208CDLZ-BLK-XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 15
+      "inventory": 14
     },
     {
       "name": "235973",
@@ -13655,7 +13837,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "235922",
@@ -13697,7 +13879,7 @@
       "lineitemPrice": "2.75",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999632
+      "inventory": 999630
     },
     {
       "name": "235911",
@@ -13809,7 +13991,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "235880",
@@ -13837,7 +14019,7 @@
       "lineitemPrice": "218.5",
       "sku": "FIM263CDMZ-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 43
+      "inventory": 42
     },
     {
       "name": "235873",
@@ -13851,7 +14033,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235873",
@@ -13893,7 +14075,7 @@
       "lineitemPrice": "214.99",
       "sku": "FIM263CDMZ-BLK-XL",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 57
+      "inventory": 56
     },
     {
       "name": "234115-EXC",
@@ -13949,7 +14131,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "235868",
@@ -14033,7 +14215,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "235853",
@@ -14089,7 +14271,7 @@
       "lineitemPrice": "67.5",
       "sku": "FIM216CSL-BLK-M",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 17
+      "inventory": 16
     },
     {
       "name": "235822",
@@ -14131,7 +14313,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "235817",
@@ -14145,7 +14327,7 @@
       "lineitemPrice": "200.0",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "235817",
@@ -14169,7 +14351,7 @@
       "orderDate": "2026-12-10",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / XXL",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / XXL",
       "lineitemPrice": "249.99",
       "sku": "FIM275CDMZ-BLK-XXL",
       "fulfillmentStatus": "unfulfilled",
@@ -14187,7 +14369,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "235801",
@@ -14215,7 +14397,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235799",
@@ -14229,7 +14411,7 @@
       "lineitemPrice": "214.99",
       "sku": "FIM263CDMZ-BLK-XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 57
+      "inventory": 56
     },
     {
       "name": "235799",
@@ -14271,7 +14453,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235797",
@@ -14509,7 +14691,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "235761",
@@ -14537,7 +14719,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "235760",
@@ -14621,7 +14803,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "235742",
@@ -14645,7 +14827,7 @@
       "orderDate": "2026-12-09",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / L",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / L",
       "lineitemPrice": "125.0",
       "sku": "FIM275CDMZ-BLK-L",
       "fulfillmentStatus": "unfulfilled",
@@ -14677,7 +14859,7 @@
       "lineitemPrice": "2.75",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999632
+      "inventory": 999630
     },
     {
       "name": "235737",
@@ -14691,7 +14873,7 @@
       "lineitemPrice": "134.99",
       "sku": "FIM653QLT-BBLK-L",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 42
+      "inventory": 43
     },
     {
       "name": "235737",
@@ -14813,7 +14995,7 @@
       "orderDate": "2026-12-09",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Redstrike Men\u2019s Motorcycle Leather Jacket - RED/BLACK / M",
+      "lineitemName": "Redstrike Men’s Motorcycle Leather Jacket - RED/BLACK / M",
       "lineitemPrice": "0.0",
       "sku": "CUS2037CDM-RBK-M",
       "fulfillmentStatus": "unfulfilled",
@@ -14831,7 +15013,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "235690",
@@ -14859,7 +15041,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "235687",
@@ -14901,7 +15083,7 @@
       "lineitemPrice": "0.0",
       "sku": "FIM263CDMZ-BLK-XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 57
+      "inventory": 56
     },
     {
       "name": "235676",
@@ -14929,7 +15111,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "235671",
@@ -14985,7 +15167,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "235662",
@@ -15027,7 +15209,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "235660",
@@ -15069,7 +15251,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "235652",
@@ -15139,7 +15321,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "235639",
@@ -15237,7 +15419,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "235626",
@@ -15279,7 +15461,7 @@
       "lineitemPrice": "3.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999883
+      "inventory": 999881
     },
     {
       "name": "235623",
@@ -15293,7 +15475,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235623",
@@ -15363,7 +15545,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "235608",
@@ -15433,7 +15615,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "235585",
@@ -15475,7 +15657,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235579",
@@ -15513,7 +15695,7 @@
       "orderDate": "2026-12-08",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / L",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / L",
       "lineitemPrice": "249.99",
       "sku": "FIM275CDMZ-BLK-L",
       "fulfillmentStatus": "fulfilled",
@@ -15541,7 +15723,7 @@
       "orderDate": "2026-12-08",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Olive Gray / 5XL",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Olive Gray / 5XL",
       "lineitemPrice": "19.99",
       "sku": "FIM418RFNL-OLVGR-5XL",
       "fulfillmentStatus": "fulfilled",
@@ -15555,7 +15737,7 @@
       "orderDate": "2026-12-08",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Blue Black / 5XL",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Blue Black / 5XL",
       "lineitemPrice": "19.99",
       "sku": "FIM418RFNL-BLUBK-5XL",
       "fulfillmentStatus": "fulfilled",
@@ -15573,7 +15755,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "235546",
@@ -15583,7 +15765,7 @@
       "orderDate": "2026-12-08",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Buffalo Red / XL",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Buffalo Red / XL",
       "lineitemPrice": "19.99",
       "sku": "FIM418RFNL-BUFRD-XL",
       "fulfillmentStatus": "fulfilled",
@@ -15597,7 +15779,7 @@
       "orderDate": "2026-12-08",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Olive Gray / XL",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Olive Gray / XL",
       "lineitemPrice": "19.99",
       "sku": "FIM418RFNL-OLVGR-XL",
       "fulfillmentStatus": "fulfilled",
@@ -15643,7 +15825,7 @@
       "lineitemPrice": "214.99",
       "sku": "FIM277CVZ-BRN-M",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 9
+      "inventory": 8
     },
     {
       "name": "235538",
@@ -15783,7 +15965,7 @@
       "lineitemPrice": "19.99",
       "sku": "FI132GEL-BLK-L",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 80
+      "inventory": 79
     },
     {
       "name": "235528",
@@ -15797,7 +15979,7 @@
       "lineitemPrice": "139.99",
       "sku": "FIM659CPM-BLK-XL",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 82
+      "inventory": 81
     },
     {
       "name": "235523",
@@ -15909,7 +16091,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235513",
@@ -15965,7 +16147,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "235508",
@@ -16021,7 +16203,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "235505",
@@ -16045,7 +16227,7 @@
       "orderDate": "2026-12-07",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Black White / 4XL",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Black White / 4XL",
       "lineitemPrice": "19.99",
       "sku": "FIM418RFNL-BKWH-4XL",
       "fulfillmentStatus": "fulfilled",
@@ -16077,7 +16259,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "235496",
@@ -16087,7 +16269,7 @@
       "orderDate": "2026-12-07",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Buffalo Red / XL",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Buffalo Red / XL",
       "lineitemPrice": "19.99",
       "sku": "FIM418RFNL-BUFRD-XL",
       "fulfillmentStatus": "unfulfilled",
@@ -16115,7 +16297,7 @@
       "orderDate": "2026-12-07",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Blue Black / XL",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Blue Black / XL",
       "lineitemPrice": "19.99",
       "sku": "FIM418RFNL-BLUBK-XL",
       "fulfillmentStatus": "fulfilled",
@@ -16161,7 +16343,7 @@
       "lineitemPrice": "2.75",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999632
+      "inventory": 999630
     },
     {
       "name": "235485",
@@ -16343,7 +16525,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235458",
@@ -16455,7 +16637,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "235448",
@@ -16511,7 +16693,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "235434",
@@ -16567,7 +16749,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235420",
@@ -16609,7 +16791,7 @@
       "lineitemPrice": "139.99",
       "sku": "FIM659CPM-BLK-XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 82
+      "inventory": 81
     },
     {
       "name": "235418",
@@ -16623,7 +16805,7 @@
       "lineitemPrice": "139.99",
       "sku": "FIM659CPM-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 68
+      "inventory": 66
     },
     {
       "name": "235413",
@@ -16679,7 +16861,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235404",
@@ -16735,7 +16917,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235403",
@@ -16805,7 +16987,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235378",
@@ -16819,7 +17001,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "235378",
@@ -16847,7 +17029,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235375",
@@ -16875,7 +17057,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235375",
@@ -16913,7 +17095,7 @@
       "orderDate": "2026-12-06",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / 4XL",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / 4XL",
       "lineitemPrice": "259.99",
       "sku": "FIM275CDMZ-BLK-4XL",
       "fulfillmentStatus": "unfulfilled",
@@ -16973,7 +17155,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235362",
@@ -17015,7 +17197,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235361",
@@ -17071,7 +17253,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "235355",
@@ -17127,7 +17309,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235350",
@@ -17141,7 +17323,7 @@
       "lineitemPrice": "139.99",
       "sku": "FIM659CPM-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 68
+      "inventory": 66
     },
     {
       "name": "235350",
@@ -17155,7 +17337,7 @@
       "lineitemPrice": "104.99",
       "sku": "FIM689NOC-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 65
+      "inventory": 64
     },
     {
       "name": "235341",
@@ -17183,7 +17365,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235341",
@@ -17211,7 +17393,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "235336",
@@ -17351,7 +17533,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235332",
@@ -17435,7 +17617,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235324",
@@ -17477,7 +17659,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "235319",
@@ -17505,7 +17687,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "235312",
@@ -17533,7 +17715,7 @@
       "lineitemPrice": "200.0",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "235303",
@@ -17611,7 +17793,7 @@
       "currency": "USD",
       "createdAt": "2026-12-06T17:17:54Z",
       "orderDate": "2026-12-06",
-      "financialStatus": "PAID",
+      "financialStatus": "PARTIALLY_REFUNDED",
       "quantity": 1,
       "lineitemName": "Free Returns on Your Order - A2R9X",
       "lineitemPrice": "5.0",
@@ -17625,13 +17807,13 @@
       "currency": "USD",
       "createdAt": "2026-12-06T17:17:54Z",
       "orderDate": "2026-12-06",
-      "financialStatus": "PAID",
+      "financialStatus": "PARTIALLY_REFUNDED",
       "quantity": 1,
       "lineitemName": "CE-2 Armor Pad Set",
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235296",
@@ -17639,7 +17821,7 @@
       "currency": "USD",
       "createdAt": "2026-12-06T17:17:54Z",
       "orderDate": "2026-12-06",
-      "financialStatus": "PAID",
+      "financialStatus": "PARTIALLY_REFUNDED",
       "quantity": 1,
       "lineitemName": "Indy Men's Motorcycle Leather Jacket - Black / M",
       "lineitemPrice": "204.99",
@@ -17673,7 +17855,7 @@
       "lineitemPrice": "214.99",
       "sku": "FIM277CVZ-BRN-M",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 9
+      "inventory": 8
     },
     {
       "name": "235292",
@@ -17725,7 +17907,7 @@
       "orderDate": "2026-12-06",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / L",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / L",
       "lineitemPrice": "249.99",
       "sku": "FIM275CDMZ-BLK-L",
       "fulfillmentStatus": "unfulfilled",
@@ -17757,7 +17939,7 @@
       "lineitemPrice": "2.75",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999632
+      "inventory": 999630
     },
     {
       "name": "235284",
@@ -17799,7 +17981,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235281",
@@ -17813,7 +17995,7 @@
       "lineitemPrice": "214.99",
       "sku": "FIM263CDMZ-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 43
+      "inventory": 42
     },
     {
       "name": "235280",
@@ -17827,7 +18009,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "235280",
@@ -17925,7 +18107,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "235266",
@@ -17977,7 +18159,7 @@
       "orderDate": "2026-12-05",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Tactical Emerald Men\u2019s Motorcycle Leather Vest - BLACK/GREEN / S",
+      "lineitemName": "Tactical Emerald Men’s Motorcycle Leather Vest - BLACK/GREEN / S",
       "lineitemPrice": "179.99",
       "sku": "CUS645LTH-04-BLKGR-S",
       "fulfillmentStatus": "unfulfilled",
@@ -18009,7 +18191,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "235255",
@@ -18051,7 +18233,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "235246",
@@ -18079,7 +18261,7 @@
       "lineitemPrice": "214.99",
       "sku": "FIM263CVZ-COPR-M",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 14
+      "inventory": 13
     },
     {
       "name": "235244",
@@ -18093,7 +18275,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235242",
@@ -18107,7 +18289,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "235242",
@@ -18135,7 +18317,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "235241",
@@ -18163,7 +18345,7 @@
       "lineitemPrice": "15.99",
       "sku": "FI211-BLK-XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 252
+      "inventory": 251
     },
     {
       "name": "235241",
@@ -18205,7 +18387,7 @@
       "lineitemPrice": "139.99",
       "sku": "FIM659CPM-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 68
+      "inventory": 66
     },
     {
       "name": "235228",
@@ -18219,7 +18401,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "235228",
@@ -18289,7 +18471,7 @@
       "lineitemPrice": "214.99",
       "sku": "FIM263CDMZ-BLK-XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 57
+      "inventory": 56
     },
     {
       "name": "235217",
@@ -18303,7 +18485,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "235217",
@@ -18345,7 +18527,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235216",
@@ -18373,7 +18555,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "235213",
@@ -18429,7 +18611,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "235200",
@@ -18471,7 +18653,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "235195",
@@ -18565,7 +18747,7 @@
       "orderDate": "2026-12-05",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / L",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / L",
       "lineitemPrice": "249.99",
       "sku": "FIM275CDMZ-BLK-L",
       "fulfillmentStatus": "fulfilled",
@@ -18625,7 +18807,7 @@
       "lineitemPrice": "214.99",
       "sku": "FIM263CDMZ-BLK-XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 57
+      "inventory": 56
     },
     {
       "name": "235177",
@@ -18639,7 +18821,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "235177",
@@ -18691,7 +18873,7 @@
       "orderDate": "2026-12-05",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Blacktop - Men\u2019s Cordura Motorcycle Vest - S",
+      "lineitemName": "Blacktop - Men’s Cordura Motorcycle Vest - S",
       "lineitemPrice": "203.52",
       "sku": "195278",
       "fulfillmentStatus": "unfulfilled",
@@ -18765,7 +18947,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235168",
@@ -18807,7 +18989,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235167",
@@ -18905,7 +19087,7 @@
       "lineitemPrice": "2.75",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999632
+      "inventory": 999630
     },
     {
       "name": "235142",
@@ -18933,7 +19115,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "235140",
@@ -18989,7 +19171,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235134",
@@ -19003,7 +19185,7 @@
       "lineitemPrice": "214.99",
       "sku": "FIM263CDMZ-BLK-XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 57
+      "inventory": 56
     },
     {
       "name": "235133",
@@ -19017,7 +19199,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "235133",
@@ -19031,7 +19213,7 @@
       "lineitemPrice": "204.99",
       "sku": "FIM208CDLZ-BLK-L",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 24
+      "inventory": 23
     },
     {
       "name": "235129",
@@ -19059,7 +19241,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "235128",
@@ -19097,7 +19279,7 @@
       "orderDate": "2026-12-04",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / XL",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / XL",
       "lineitemPrice": "249.99",
       "sku": "FIM275CDMZ-BLK-XL",
       "fulfillmentStatus": "fulfilled",
@@ -19227,7 +19409,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235115",
@@ -19283,7 +19465,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235112",
@@ -19311,7 +19493,7 @@
       "lineitemPrice": "2.75",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999632
+      "inventory": 999630
     },
     {
       "name": "235098",
@@ -19353,7 +19535,7 @@
       "lineitemPrice": "24.99",
       "sku": "FI208-BLK-M",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 83
+      "inventory": 82
     },
     {
       "name": "235094",
@@ -19381,7 +19563,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "235092",
@@ -19493,7 +19675,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235072",
@@ -19577,7 +19759,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235061",
@@ -19601,7 +19783,7 @@
       "orderDate": "2026-12-04",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Redstrike Men\u2019s Motorcycle Leather Jacket - RED/BLACK / XL",
+      "lineitemName": "Redstrike Men’s Motorcycle Leather Jacket - RED/BLACK / XL",
       "lineitemPrice": "125.0",
       "sku": "CUS2037CDM-RBK-XL",
       "fulfillmentStatus": "unfulfilled",
@@ -19619,7 +19801,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "235053",
@@ -19703,7 +19885,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235040",
@@ -19713,7 +19895,7 @@
       "orderDate": "2026-12-04",
       "financialStatus": "PARTIALLY_REFUNDED",
       "quantity": 1,
-      "lineitemName": "Tactical Emerald Men\u2019s Motorcycle Leather Vest - BLACK/GREEN / 3XL",
+      "lineitemName": "Tactical Emerald Men’s Motorcycle Leather Vest - BLACK/GREEN / 3XL",
       "lineitemPrice": "184.99",
       "sku": "CUS645LTH-04-BLKGR-3XL",
       "fulfillmentStatus": "fulfilled",
@@ -19759,7 +19941,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "235035",
@@ -19829,7 +20011,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "235031",
@@ -19899,7 +20081,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "235025",
@@ -19927,7 +20109,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "235022",
@@ -20137,7 +20319,7 @@
       "lineitemPrice": "214.99",
       "sku": "FIM263CDMZ-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 43
+      "inventory": 42
     },
     {
       "name": "234987",
@@ -20193,7 +20375,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234976",
@@ -20277,7 +20459,7 @@
       "lineitemPrice": "214.99",
       "sku": "FIM263CDMZ-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 43
+      "inventory": 42
     },
     {
       "name": "234951",
@@ -20291,7 +20473,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "234951",
@@ -20333,7 +20515,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234948",
@@ -20375,7 +20557,7 @@
       "lineitemPrice": "19.99",
       "sku": "FI132GEL-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 80
+      "inventory": 79
     },
     {
       "name": "234946",
@@ -20441,7 +20623,7 @@
       "orderDate": "2026-12-03",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Redstrike Men\u2019s Motorcycle Leather Jacket - RED/BLACK / XL",
+      "lineitemName": "Redstrike Men’s Motorcycle Leather Jacket - RED/BLACK / XL",
       "lineitemPrice": "249.99",
       "sku": "CUS2037CDM-RBK-XL",
       "fulfillmentStatus": "unfulfilled",
@@ -20459,7 +20641,7 @@
       "lineitemPrice": "19.99",
       "sku": "FI132GEL-BLK-M",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 42
+      "inventory": 41
     },
     {
       "name": "234933",
@@ -20529,7 +20711,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234930",
@@ -20557,7 +20739,7 @@
       "lineitemPrice": "200.0",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "234925",
@@ -20613,7 +20795,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "234917",
@@ -20683,7 +20865,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "234911",
@@ -20697,7 +20879,7 @@
       "lineitemPrice": "15.99",
       "sku": "FI211-BLK-XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 252
+      "inventory": 251
     },
     {
       "name": "234911",
@@ -20711,7 +20893,7 @@
       "lineitemPrice": "19.99",
       "sku": "FI132GEL-BLK-XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 445
+      "inventory": 441
     },
     {
       "name": "234911",
@@ -20739,7 +20921,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234906",
@@ -20767,7 +20949,7 @@
       "lineitemPrice": "2.75",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999632
+      "inventory": 999630
     },
     {
       "name": "234905",
@@ -20781,7 +20963,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234905",
@@ -20823,7 +21005,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234904",
@@ -20865,7 +21047,7 @@
       "lineitemPrice": "139.99",
       "sku": "FIM659CPM-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 68
+      "inventory": 66
     },
     {
       "name": "234898",
@@ -20879,7 +21061,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234898",
@@ -20963,7 +21145,7 @@
       "lineitemPrice": "214.99",
       "sku": "FIL185SDMZ-BLK-S",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 4
+      "inventory": 3
     },
     {
       "name": "234895",
@@ -21005,7 +21187,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234893",
@@ -21019,7 +21201,7 @@
       "lineitemPrice": "214.99",
       "sku": "FIM263CDMZ-BLK-M",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 12
+      "inventory": 11
     },
     {
       "name": "234880",
@@ -21047,7 +21229,7 @@
       "lineitemPrice": "200.0",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "234877",
@@ -21061,7 +21243,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "234877",
@@ -21103,7 +21285,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234863",
@@ -21145,7 +21327,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234862",
@@ -21187,7 +21369,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234858",
@@ -21215,7 +21397,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "234855",
@@ -21257,7 +21439,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "234851",
@@ -21285,7 +21467,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "234847",
@@ -21299,7 +21481,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234847",
@@ -21355,7 +21537,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "234830",
@@ -21425,7 +21607,7 @@
       "lineitemPrice": "174.99",
       "sku": "FIM659CPM-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 68
+      "inventory": 66
     },
     {
       "name": "234823",
@@ -21435,7 +21617,7 @@
       "orderDate": "2026-12-02",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Buffalo Red / M",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Buffalo Red / M",
       "lineitemPrice": "19.99",
       "sku": "FIM418RFNL-BUFRD-M",
       "fulfillmentStatus": "fulfilled",
@@ -21467,7 +21649,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234823",
@@ -21565,7 +21747,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234813",
@@ -21589,7 +21771,7 @@
       "orderDate": "2026-12-02",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Men\u2019s Major League Motorcycle T-Shirt - BLUE / 2XL",
+      "lineitemName": "Men’s Major League Motorcycle T-Shirt - BLUE / 2XL",
       "lineitemPrice": "15.99",
       "sku": "",
       "fulfillmentStatus": "fulfilled",
@@ -21603,7 +21785,7 @@
       "orderDate": "2026-12-02",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / XL",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / XL",
       "lineitemPrice": "125.0",
       "sku": "FIM275CDMZ-BLK-XL",
       "fulfillmentStatus": "unfulfilled",
@@ -21649,7 +21831,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234801",
@@ -21673,7 +21855,7 @@
       "orderDate": "2026-12-02",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / XL",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / XL",
       "lineitemPrice": "249.99",
       "sku": "FIM275CDMZ-BLK-XL",
       "fulfillmentStatus": "unfulfilled",
@@ -21705,7 +21887,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234792",
@@ -21743,7 +21925,7 @@
       "orderDate": "2026-12-01",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / XXL",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / XXL",
       "lineitemPrice": "249.99",
       "sku": "FIM275CDMZ-BLK-XXL",
       "fulfillmentStatus": "unfulfilled",
@@ -21775,7 +21957,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234789",
@@ -21817,7 +21999,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234788",
@@ -21845,7 +22027,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "234785",
@@ -21971,7 +22153,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234773",
@@ -22055,7 +22237,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234757",
@@ -22083,7 +22265,7 @@
       "lineitemPrice": "19.99",
       "sku": "FI132GEL-BLK-L",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 80
+      "inventory": 79
     },
     {
       "name": "234751",
@@ -22181,7 +22363,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "234736",
@@ -22209,7 +22391,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "234733",
@@ -22251,7 +22433,7 @@
       "lineitemPrice": "35.67",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234728",
@@ -22279,7 +22461,7 @@
       "lineitemPrice": "2.75",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999632
+      "inventory": 999630
     },
     {
       "name": "234726",
@@ -22321,7 +22503,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234711",
@@ -22335,7 +22517,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "230442-EXC",
@@ -22377,7 +22559,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234706",
@@ -22405,7 +22587,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234705",
@@ -22419,7 +22601,7 @@
       "lineitemPrice": "19.99",
       "sku": "FI132GEL-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 80
+      "inventory": 79
     },
     {
       "name": "234705",
@@ -22475,7 +22657,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234690",
@@ -22489,7 +22671,7 @@
       "lineitemPrice": "142.39",
       "sku": "FIM659CPM-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 68
+      "inventory": 66
     },
     {
       "name": "234688",
@@ -22517,7 +22699,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234688",
@@ -22539,12 +22721,12 @@
       "currency": "USD",
       "createdAt": "2026-12-01T13:47:07Z",
       "orderDate": "2026-12-01",
-      "financialStatus": "PAID",
+      "financialStatus": "REFUNDED",
       "quantity": 1,
       "lineitemName": "Electra - Women's Motorcycle Leather Jacket - Black Brown / XL",
       "lineitemPrice": "204.99",
       "sku": "FIL198CHLZ-BLKBR-XL",
-      "fulfillmentStatus": "unfulfilled",
+      "fulfillmentStatus": "fulfilled",
       "inventory": 0
     },
     {
@@ -22559,7 +22741,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234683",
@@ -22615,7 +22797,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234677",
@@ -22699,7 +22881,7 @@
       "lineitemPrice": "2.75",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999632
+      "inventory": 999630
     },
     {
       "name": "234674",
@@ -22769,7 +22951,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "234671",
@@ -22867,7 +23049,7 @@
       "lineitemPrice": "3.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999883
+      "inventory": 999881
     },
     {
       "name": "234664",
@@ -22881,7 +23063,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234664",
@@ -23077,7 +23259,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "234643",
@@ -23133,7 +23315,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234641",
@@ -23161,7 +23343,7 @@
       "lineitemPrice": "2.75",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999632
+      "inventory": 999630
     },
     {
       "name": "234636",
@@ -23189,7 +23371,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234635",
@@ -23199,7 +23381,7 @@
       "orderDate": "2026-11-30",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / Made To Measure (+$50 USD)",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / Made To Measure (+$50 USD)",
       "lineitemPrice": "289.99",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
@@ -23213,7 +23395,7 @@
       "orderDate": "2026-11-30",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / Made To Measure (+$50 USD)",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / Made To Measure (+$50 USD)",
       "lineitemPrice": "289.99",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
@@ -23245,7 +23427,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234626",
@@ -23343,7 +23525,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234624",
@@ -23441,7 +23623,7 @@
       "lineitemPrice": "79.99",
       "sku": "ATL3071-PNK-S",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 53
+      "inventory": 52
     },
     {
       "name": "234619",
@@ -23497,7 +23679,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234619",
@@ -23567,7 +23749,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "234615",
@@ -23581,7 +23763,7 @@
       "lineitemPrice": "139.99",
       "sku": "FIM659CPM-BLK-XL",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 82
+      "inventory": 81
     },
     {
       "name": "234611",
@@ -23637,7 +23819,7 @@
       "lineitemPrice": "12.99",
       "sku": "FI208-BLK-M",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 83
+      "inventory": 82
     },
     {
       "name": "234609",
@@ -23735,7 +23917,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234609",
@@ -23791,7 +23973,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234604",
@@ -23833,7 +24015,7 @@
       "lineitemPrice": "9.99",
       "sku": "FI132GEL-BLK-XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 445
+      "inventory": 441
     },
     {
       "name": "234604",
@@ -23917,7 +24099,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234596",
@@ -23927,7 +24109,7 @@
       "orderDate": "2026-11-30",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Olive Gray / XL",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Olive Gray / XL",
       "lineitemPrice": "13.99",
       "sku": "FIM418RFNL-OLVGR-XL",
       "fulfillmentStatus": "fulfilled",
@@ -24029,7 +24211,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234585",
@@ -24057,7 +24239,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234581",
@@ -24099,7 +24281,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "234580",
@@ -24141,7 +24323,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "234572",
@@ -24155,7 +24337,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234572",
@@ -24193,7 +24375,7 @@
       "orderDate": "2026-11-30",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Blue Black / L",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Blue Black / L",
       "lineitemPrice": "17.99",
       "sku": "FIM418RFNL-BLUBK-L",
       "fulfillmentStatus": "fulfilled",
@@ -24211,7 +24393,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "234566",
@@ -24225,7 +24407,7 @@
       "lineitemPrice": "18.99",
       "sku": "FI132GEL-BLK-L",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 80
+      "inventory": 79
     },
     {
       "name": "234566",
@@ -24239,7 +24421,7 @@
       "lineitemPrice": "104.99",
       "sku": "FIM689NOC-BLK-L",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 65
+      "inventory": 64
     },
     {
       "name": "234565",
@@ -24253,7 +24435,7 @@
       "lineitemPrice": "200.0",
       "sku": "",
       "fulfillmentStatus": "fulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "234565",
@@ -24281,7 +24463,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "234559",
@@ -24505,7 +24687,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234550",
@@ -24533,7 +24715,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "234548",
@@ -24547,7 +24729,7 @@
       "lineitemPrice": "204.99",
       "sku": "FIM288CHRZ-BLK-L",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 34
+      "inventory": 33
     },
     {
       "name": "234538",
@@ -24575,7 +24757,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234538",
@@ -24617,7 +24799,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234537",
@@ -24729,7 +24911,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "234525",
@@ -24757,7 +24939,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "234524",
@@ -24799,7 +24981,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234521",
@@ -25051,7 +25233,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234489",
@@ -25107,7 +25289,7 @@
       "lineitemPrice": "104.99",
       "sku": "FMM690BSF-BLK-XXL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 18
+      "inventory": 16
     },
     {
       "name": "234487",
@@ -25121,7 +25303,7 @@
       "lineitemPrice": "104.99",
       "sku": "FIM689NOC-BLK-XXL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 20
+      "inventory": 19
     },
     {
       "name": "234487",
@@ -25163,7 +25345,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234487",
@@ -25233,7 +25415,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234486",
@@ -25261,7 +25443,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "234479",
@@ -25303,7 +25485,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "234475",
@@ -25387,7 +25569,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234465",
@@ -25471,7 +25653,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234451",
@@ -25513,7 +25695,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "234441",
@@ -25523,7 +25705,7 @@
       "orderDate": "2026-11-30",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Rosie Women\u2019s Motorcycle Leather Vest - Black / L",
+      "lineitemName": "Rosie Women’s Motorcycle Leather Vest - Black / L",
       "lineitemPrice": "139.99",
       "sku": "CUS5010LTH-BLK-L",
       "fulfillmentStatus": "unfulfilled",
@@ -25541,7 +25723,7 @@
       "lineitemPrice": "204.99",
       "sku": "FIM288CHRZ-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 34
+      "inventory": 33
     },
     {
       "name": "234434",
@@ -25597,7 +25779,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234431",
@@ -25709,7 +25891,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234423",
@@ -25723,7 +25905,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234423",
@@ -25765,7 +25947,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234419",
@@ -25793,7 +25975,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "234418",
@@ -25821,7 +26003,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234417",
@@ -25891,7 +26073,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234412",
@@ -25961,7 +26143,7 @@
       "lineitemPrice": "18.99",
       "sku": "FI132GEL-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 80
+      "inventory": 79
     },
     {
       "name": "234411",
@@ -26003,7 +26185,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "234407",
@@ -26059,7 +26241,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "234400",
@@ -26101,7 +26283,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234398",
@@ -26111,7 +26293,7 @@
       "orderDate": "2026-11-30",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / L",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / L",
       "lineitemPrice": "249.99",
       "sku": "FIM275CDMZ-BLK-L",
       "fulfillmentStatus": "unfulfilled",
@@ -26125,7 +26307,7 @@
       "orderDate": "2026-11-30",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / M",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / M",
       "lineitemPrice": "249.99",
       "sku": "FIM275CDMZ-BLK-M",
       "fulfillmentStatus": "unfulfilled",
@@ -26157,7 +26339,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "234392",
@@ -26241,7 +26423,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234378",
@@ -26279,7 +26461,7 @@
       "orderDate": "2026-11-30",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Buffalo Red / L",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Buffalo Red / L",
       "lineitemPrice": "18.99",
       "sku": "FIM418RFNL-BUFRD-L",
       "fulfillmentStatus": "fulfilled",
@@ -26293,7 +26475,7 @@
       "orderDate": "2026-11-30",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Green White / L",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Green White / L",
       "lineitemPrice": "12.99",
       "sku": "FIM418RFNL-GNW-L",
       "fulfillmentStatus": "fulfilled",
@@ -26311,7 +26493,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "234373",
@@ -26325,7 +26507,7 @@
       "lineitemPrice": "139.99",
       "sku": "FIM659CPM-BLK-XL",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 82
+      "inventory": 81
     },
     {
       "name": "234369",
@@ -26339,7 +26521,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "234369",
@@ -26367,7 +26549,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234366",
@@ -26381,7 +26563,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "234366",
@@ -26479,7 +26661,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234353",
@@ -26493,7 +26675,7 @@
       "lineitemPrice": "214.99",
       "sku": "FIM263CDMZ-BLK-XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 57
+      "inventory": 56
     },
     {
       "name": "234353",
@@ -26521,7 +26703,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234346",
@@ -26577,7 +26759,7 @@
       "lineitemPrice": "214.99",
       "sku": "FIM277CVZ-BRN-M",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 9
+      "inventory": 8
     },
     {
       "name": "234343",
@@ -26591,7 +26773,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234343",
@@ -26629,7 +26811,7 @@
       "orderDate": "2026-11-30",
       "financialStatus": "REFUNDED",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / XL",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / XL",
       "lineitemPrice": "249.99",
       "sku": "FIM275CDMZ-BLK-XL",
       "fulfillmentStatus": "fulfilled",
@@ -26773,7 +26955,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "234323",
@@ -26787,7 +26969,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234323",
@@ -26815,7 +26997,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "234319",
@@ -26829,7 +27011,7 @@
       "lineitemPrice": "204.99",
       "sku": "FIM208CDLZ-BLK-XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 15
+      "inventory": 14
     },
     {
       "name": "234316",
@@ -26843,7 +27025,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234316",
@@ -26899,7 +27081,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234313",
@@ -26941,7 +27123,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "234308",
@@ -26955,7 +27137,7 @@
       "lineitemPrice": "139.99",
       "sku": "FIM659CPM-BLK-L",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 68
+      "inventory": 66
     },
     {
       "name": "234298",
@@ -26969,7 +27151,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "234298",
@@ -27011,7 +27193,7 @@
       "lineitemPrice": "214.99",
       "sku": "FIM263CDMZ-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 43
+      "inventory": 42
     },
     {
       "name": "234293",
@@ -27021,7 +27203,7 @@
       "orderDate": "2026-11-30",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Buffalo Red / L",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Buffalo Red / L",
       "lineitemPrice": "18.99",
       "sku": "FIM418RFNL-BUFRD-L",
       "fulfillmentStatus": "unfulfilled",
@@ -27053,7 +27235,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "234284",
@@ -27081,7 +27263,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "234283",
@@ -27109,7 +27291,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234275",
@@ -27123,7 +27305,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "234275",
@@ -27137,7 +27319,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234275",
@@ -27165,7 +27347,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "234274",
@@ -27179,7 +27361,7 @@
       "lineitemPrice": "139.99",
       "sku": "FIM659CPM-BLK-XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 82
+      "inventory": 81
     },
     {
       "name": "234272",
@@ -27193,7 +27375,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234272",
@@ -27249,7 +27431,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234267",
@@ -27315,7 +27497,7 @@
       "orderDate": "2026-11-30",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / XL",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / XL",
       "lineitemPrice": "249.99",
       "sku": "FIM275CDMZ-BLK-XL",
       "fulfillmentStatus": "unfulfilled",
@@ -27347,7 +27529,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234251",
@@ -27403,7 +27585,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234250",
@@ -27445,7 +27627,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234248",
@@ -27515,7 +27697,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234237",
@@ -27585,7 +27767,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "234235",
@@ -27599,7 +27781,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234235",
@@ -27697,7 +27879,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "234225",
@@ -27879,7 +28061,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "234203",
@@ -27921,7 +28103,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234201",
@@ -27963,7 +28145,7 @@
       "lineitemPrice": "117.39",
       "sku": "FIM689NOC5X-BLK-3XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 22
+      "inventory": 23
     },
     {
       "name": "234199",
@@ -27977,7 +28159,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "234199",
@@ -28047,7 +28229,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234196",
@@ -28075,7 +28257,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234189",
@@ -28159,7 +28341,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234171",
@@ -28187,7 +28369,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "234170",
@@ -28215,7 +28397,7 @@
       "lineitemPrice": "12.99",
       "sku": "FI208-BLK-M",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 83
+      "inventory": 82
     },
     {
       "name": "234170",
@@ -28355,7 +28537,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "234161",
@@ -28481,7 +28663,7 @@
       "lineitemPrice": "214.99",
       "sku": "FIM263CDMZ-BLK-XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 57
+      "inventory": 56
     },
     {
       "name": "234147",
@@ -28593,7 +28775,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234138",
@@ -28649,7 +28831,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234136",
@@ -28705,7 +28887,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234134",
@@ -28719,7 +28901,7 @@
       "lineitemPrice": "12.99",
       "sku": "FI208-BLK-M",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 83
+      "inventory": 82
     },
     {
       "name": "234134",
@@ -28761,7 +28943,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234127",
@@ -28775,7 +28957,7 @@
       "lineitemPrice": "200.0",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "234127",
@@ -28817,7 +28999,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "234122",
@@ -28831,7 +29013,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234122",
@@ -28859,7 +29041,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "234120",
@@ -28873,7 +29055,7 @@
       "lineitemPrice": "114.99",
       "sku": "FMM690BSF-BLK-3XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 31
+      "inventory": 30
     },
     {
       "name": "234120",
@@ -28915,7 +29097,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "234116",
@@ -28943,7 +29125,7 @@
       "lineitemPrice": "139.99",
       "sku": "FIM659CPM-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 68
+      "inventory": 66
     },
     {
       "name": "234104",
@@ -28957,7 +29139,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "234104",
@@ -29013,7 +29195,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234099",
@@ -29027,7 +29209,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234099",
@@ -29069,7 +29251,7 @@
       "lineitemPrice": "9.99",
       "sku": "FIMB16005-BLK-38",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 141
+      "inventory": 140
     },
     {
       "name": "234098",
@@ -29125,7 +29307,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "234096",
@@ -29153,7 +29335,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "234091",
@@ -29181,7 +29363,7 @@
       "lineitemPrice": "114.99",
       "sku": "FIM689NOC5X-BLK-3XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 22
+      "inventory": 23
     },
     {
       "name": "234084",
@@ -29195,7 +29377,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "234084",
@@ -29209,7 +29391,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234084",
@@ -29237,7 +29419,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234080",
@@ -29265,7 +29447,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234074",
@@ -29293,7 +29475,7 @@
       "lineitemPrice": "104.99",
       "sku": "FIM243CSLZ-BLK-M",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 89
+      "inventory": 88
     },
     {
       "name": "234069",
@@ -29475,7 +29657,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234065",
@@ -29517,7 +29699,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234064",
@@ -29527,7 +29709,7 @@
       "orderDate": "2026-11-30",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / XL",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / XL",
       "lineitemPrice": "125.0",
       "sku": "FIM275CDMZ-BLK-XL",
       "fulfillmentStatus": "unfulfilled",
@@ -29559,7 +29741,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234063",
@@ -29573,7 +29755,7 @@
       "lineitemPrice": "134.99",
       "sku": "FIM216CSL-BLK-XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 13
+      "inventory": 12
     },
     {
       "name": "234063",
@@ -29615,7 +29797,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "234062",
@@ -29629,7 +29811,7 @@
       "lineitemPrice": "139.99",
       "sku": "FIM659CPM-BLK-XL",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 82
+      "inventory": 81
     },
     {
       "name": "234056",
@@ -29643,7 +29825,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "234056",
@@ -29671,7 +29853,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "234052",
@@ -29825,7 +30007,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "234039",
@@ -29853,7 +30035,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234036",
@@ -29895,7 +30077,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "234033",
@@ -29951,7 +30133,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "234029",
@@ -29965,7 +30147,7 @@
       "lineitemPrice": "104.99",
       "sku": "FMM690BSF-BLK-M",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 5
+      "inventory": 4
     },
     {
       "name": "234022",
@@ -29979,7 +30161,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "234022",
@@ -29993,7 +30175,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234022",
@@ -30049,7 +30231,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "234018",
@@ -30077,7 +30259,7 @@
       "lineitemPrice": "200.0",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "234014",
@@ -30119,7 +30301,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234012",
@@ -30133,7 +30315,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "234011",
@@ -30231,7 +30413,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "234001",
@@ -30287,7 +30469,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "234000",
@@ -30315,7 +30497,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "233996",
@@ -30343,7 +30525,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233993",
@@ -30357,7 +30539,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233993",
@@ -30423,7 +30605,7 @@
       "orderDate": "2026-11-29",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / L",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / L",
       "lineitemPrice": "249.99",
       "sku": "FIM275CDMZ-BLK-L",
       "fulfillmentStatus": "fulfilled",
@@ -30441,7 +30623,7 @@
       "lineitemPrice": "67.5",
       "sku": "FIM216CSL-BLK-M",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 17
+      "inventory": 16
     },
     {
       "name": "233987",
@@ -30511,7 +30693,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233983",
@@ -30539,7 +30721,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "233981",
@@ -30581,7 +30763,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233979",
@@ -30665,7 +30847,7 @@
       "lineitemPrice": "102.5",
       "sku": "FIM208CDLZ-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 24
+      "inventory": 23
     },
     {
       "name": "233968",
@@ -30791,7 +30973,7 @@
       "lineitemPrice": "2.75",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999632
+      "inventory": 999630
     },
     {
       "name": "233960",
@@ -30833,7 +31015,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233955",
@@ -30875,7 +31057,7 @@
       "lineitemPrice": "3.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999883
+      "inventory": 999881
     },
     {
       "name": "233949",
@@ -30889,7 +31071,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233949",
@@ -30959,7 +31141,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "233935",
@@ -30973,7 +31155,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233935",
@@ -31015,7 +31197,7 @@
       "lineitemPrice": "9.99",
       "sku": "FI132GEL-BLK-XL",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 445
+      "inventory": 441
     },
     {
       "name": "233918",
@@ -31043,7 +31225,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233918",
@@ -31067,7 +31249,7 @@
       "orderDate": "2026-11-29",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / L",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / L",
       "lineitemPrice": "249.99",
       "sku": "FIM275CDMZ-BLK-L",
       "fulfillmentStatus": "unfulfilled",
@@ -31099,7 +31281,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233915",
@@ -31155,7 +31337,7 @@
       "lineitemPrice": "9.99",
       "sku": "FI132GEL-BLK-XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 445
+      "inventory": 441
     },
     {
       "name": "233909",
@@ -31183,7 +31365,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233909",
@@ -31211,7 +31393,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "233907",
@@ -31253,7 +31435,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233902",
@@ -31291,7 +31473,7 @@
       "orderDate": "2026-11-29",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Buffalo Red / 5XL",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Buffalo Red / 5XL",
       "lineitemPrice": "19.99",
       "sku": "FIM418RFNL-BUFRD-5XL",
       "fulfillmentStatus": "fulfilled",
@@ -31309,7 +31491,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "233891",
@@ -31351,7 +31533,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "233885",
@@ -31365,7 +31547,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233885",
@@ -31407,7 +31589,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233878",
@@ -31435,7 +31617,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233877",
@@ -31477,7 +31659,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "233876",
@@ -31519,7 +31701,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233874",
@@ -31533,7 +31715,7 @@
       "lineitemPrice": "214.99",
       "sku": "FIM263CDMZ-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 43
+      "inventory": 42
     },
     {
       "name": "233872",
@@ -31561,7 +31743,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233872",
@@ -31603,7 +31785,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233852",
@@ -31659,7 +31841,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233827",
@@ -31673,7 +31855,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233827",
@@ -31729,7 +31911,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233806",
@@ -31743,7 +31925,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "233806",
@@ -31771,7 +31953,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "233802",
@@ -31827,7 +32009,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233797",
@@ -31855,7 +32037,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233796",
@@ -31897,7 +32079,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233791",
@@ -31925,7 +32107,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "233782",
@@ -32037,7 +32219,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233777",
@@ -32065,7 +32247,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "233772",
@@ -32093,7 +32275,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233766",
@@ -32359,7 +32541,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233728",
@@ -32383,7 +32565,7 @@
       "orderDate": "2026-11-29",
       "financialStatus": "PARTIALLY_REFUNDED",
       "quantity": 1,
-      "lineitemName": "Men\u2019s Major League Motorcycle T-Shirt - BLUE / 2XL",
+      "lineitemName": "Men’s Major League Motorcycle T-Shirt - BLUE / 2XL",
       "lineitemPrice": "15.99",
       "sku": "",
       "fulfillmentStatus": "fulfilled",
@@ -32499,7 +32681,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233715",
@@ -32513,7 +32695,7 @@
       "lineitemPrice": "3.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999883
+      "inventory": 999881
     },
     {
       "name": "233715",
@@ -32527,7 +32709,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233715",
@@ -32555,7 +32737,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233713",
@@ -32607,7 +32789,7 @@
       "orderDate": "2026-11-29",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / M",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / M",
       "lineitemPrice": "249.99",
       "sku": "FIM275CDMZ-BLK-M",
       "fulfillmentStatus": "unfulfilled",
@@ -32639,7 +32821,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "233707",
@@ -32681,7 +32863,7 @@
       "lineitemPrice": "9.99",
       "sku": "FIMB16005-BLK-38",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 141
+      "inventory": 140
     },
     {
       "name": "233707",
@@ -32733,7 +32915,7 @@
       "orderDate": "2026-11-29",
       "financialStatus": "PARTIALLY_REFUNDED",
       "quantity": 1,
-      "lineitemName": "Men\u2019s Major League Motorcycle T-Shirt - BLACK / L",
+      "lineitemName": "Men’s Major League Motorcycle T-Shirt - BLACK / L",
       "lineitemPrice": "15.99",
       "sku": "FIT-007",
       "fulfillmentStatus": "fulfilled",
@@ -32751,7 +32933,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "233694",
@@ -32765,7 +32947,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233694",
@@ -32793,7 +32975,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233691",
@@ -32803,7 +32985,7 @@
       "orderDate": "2026-11-29",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Buffalo Red / 3XL",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Buffalo Red / 3XL",
       "lineitemPrice": "19.99",
       "sku": "FIM418RFNL-BUFRD-3XL",
       "fulfillmentStatus": "fulfilled",
@@ -32821,7 +33003,7 @@
       "lineitemPrice": "200.0",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "233676",
@@ -32849,7 +33031,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233675",
@@ -32877,7 +33059,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "233671",
@@ -32905,7 +33087,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233670",
@@ -32933,7 +33115,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "233663",
@@ -32989,7 +33171,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233658",
@@ -33129,7 +33311,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233657",
@@ -33199,7 +33381,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233656",
@@ -33338,8 +33520,8 @@
       "lineitemName": "Top Performer Men's Motorcycle Leather Jacket - Black / L",
       "lineitemPrice": "204.99",
       "sku": "FIM288CHRZ-BLK-L",
-      "fulfillmentStatus": "unfulfilled",
-      "inventory": 34
+      "fulfillmentStatus": "fulfilled",
+      "inventory": 33
     },
     {
       "name": "233639",
@@ -33465,7 +33647,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233631",
@@ -33507,7 +33689,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "233629",
@@ -33521,7 +33703,7 @@
       "lineitemPrice": "12.99",
       "sku": "FI122GL-BLK-M",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 163
+      "inventory": 162
     },
     {
       "name": "233629",
@@ -33549,7 +33731,7 @@
       "lineitemPrice": "200.0",
       "sku": "",
       "fulfillmentStatus": "fulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "233617",
@@ -33577,7 +33759,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233617",
@@ -33601,7 +33783,7 @@
       "orderDate": "2026-11-28",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / S",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / S",
       "lineitemPrice": "249.99",
       "sku": "FIM275CDMZ-BLK-S",
       "fulfillmentStatus": "unfulfilled",
@@ -33619,7 +33801,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233611",
@@ -33787,7 +33969,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233587",
@@ -33801,7 +33983,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "233587",
@@ -33839,7 +34021,7 @@
       "orderDate": "2026-11-28",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / L",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / L",
       "lineitemPrice": "249.99",
       "sku": "FIM275CDMZ-BLK-L",
       "fulfillmentStatus": "unfulfilled",
@@ -33857,7 +34039,7 @@
       "lineitemPrice": "3.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999883
+      "inventory": 999881
     },
     {
       "name": "233583",
@@ -33885,7 +34067,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233583",
@@ -33927,7 +34109,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233576",
@@ -33941,7 +34123,7 @@
       "lineitemPrice": "200.0",
       "sku": "",
       "fulfillmentStatus": "fulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "233576",
@@ -33983,7 +34165,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "233575",
@@ -33997,7 +34179,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233575",
@@ -34053,7 +34235,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "233569",
@@ -34193,7 +34375,7 @@
       "lineitemPrice": "124.99",
       "sku": "FIM840CDD-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 21
+      "inventory": 20
     },
     {
       "name": "233561",
@@ -34291,7 +34473,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233545",
@@ -34305,7 +34487,7 @@
       "lineitemPrice": "67.5",
       "sku": "FIM216CSL-BLK-M",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 17
+      "inventory": 16
     },
     {
       "name": "233544",
@@ -34319,7 +34501,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233544",
@@ -34347,7 +34529,7 @@
       "lineitemPrice": "2.75",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999632
+      "inventory": 999630
     },
     {
       "name": "233542",
@@ -34361,7 +34543,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233542",
@@ -34403,7 +34585,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233534",
@@ -34417,7 +34599,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233534",
@@ -34459,7 +34641,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "233530",
@@ -34473,7 +34655,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233530",
@@ -34599,7 +34781,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233523",
@@ -34613,7 +34795,7 @@
       "lineitemPrice": "12.99",
       "sku": "FI208-BLK-M",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 83
+      "inventory": 82
     },
     {
       "name": "233523",
@@ -34683,7 +34865,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233517",
@@ -34851,7 +35033,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233510",
@@ -34879,7 +35061,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233509",
@@ -34921,7 +35103,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "233505",
@@ -35033,7 +35215,7 @@
       "lineitemPrice": "9.99",
       "sku": "FI132GEL-BLK-XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 445
+      "inventory": 441
     },
     {
       "name": "233497",
@@ -35085,7 +35267,7 @@
       "orderDate": "2026-11-28",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Green White / XL",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Green White / XL",
       "lineitemPrice": "9.99",
       "sku": "FIM418RFNL-GNW-XL",
       "fulfillmentStatus": "fulfilled",
@@ -35099,7 +35281,7 @@
       "orderDate": "2026-11-28",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Green White / M",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Green White / M",
       "lineitemPrice": "9.99",
       "sku": "FIM418RFNL-GNW-M",
       "fulfillmentStatus": "fulfilled",
@@ -35117,7 +35299,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "233496",
@@ -35131,7 +35313,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233496",
@@ -35173,7 +35355,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "233494",
@@ -35187,7 +35369,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233494",
@@ -35257,7 +35439,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233488",
@@ -35285,7 +35467,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "233487",
@@ -35299,7 +35481,7 @@
       "lineitemPrice": "104.99",
       "sku": "FIM689NOC-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 65
+      "inventory": 64
     },
     {
       "name": "233487",
@@ -35383,7 +35565,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233481",
@@ -35397,7 +35579,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "233481",
@@ -35453,7 +35635,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "233476",
@@ -35481,7 +35663,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233473",
@@ -35523,7 +35705,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "233471",
@@ -35537,7 +35719,7 @@
       "lineitemPrice": "104.99",
       "sku": "FIM689NOC-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 65
+      "inventory": 64
     },
     {
       "name": "233470",
@@ -35551,7 +35733,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "233470",
@@ -35579,7 +35761,7 @@
       "lineitemPrice": "139.99",
       "sku": "FIM659CPM-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 68
+      "inventory": 66
     },
     {
       "name": "233465",
@@ -35635,7 +35817,7 @@
       "lineitemPrice": "214.99",
       "sku": "FIM263CDMZ-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 43
+      "inventory": 42
     },
     {
       "name": "233458",
@@ -35677,7 +35859,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233457",
@@ -35761,7 +35943,7 @@
       "lineitemPrice": "14.99",
       "sku": "FI216-BLK-XXL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 31
+      "inventory": 30
     },
     {
       "name": "233457",
@@ -35817,7 +35999,7 @@
       "lineitemPrice": "2.75",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999632
+      "inventory": 999630
     },
     {
       "name": "233445",
@@ -35831,7 +36013,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233445",
@@ -35929,7 +36111,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233435",
@@ -35943,7 +36125,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233435",
@@ -35957,7 +36139,7 @@
       "lineitemPrice": "59.99",
       "sku": "FIM694PM-RED-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 226
+      "inventory": 225
     },
     {
       "name": "233434",
@@ -35999,7 +36181,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233422",
@@ -36041,7 +36223,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233418",
@@ -36055,7 +36237,7 @@
       "lineitemPrice": "214.99",
       "sku": "FIM263CDMZ-BLK-XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 57
+      "inventory": 56
     },
     {
       "name": "233406",
@@ -36163,7 +36345,7 @@
       "orderDate": "2026-11-28",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Buffalo Red / L",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Buffalo Red / L",
       "lineitemPrice": "18.99",
       "sku": "FIM418RFNL-BUFRD-L",
       "fulfillmentStatus": "fulfilled",
@@ -36181,7 +36363,7 @@
       "lineitemPrice": "67.5",
       "sku": "FIM216CSL-BLK-XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 13
+      "inventory": 12
     },
     {
       "name": "233388",
@@ -36195,7 +36377,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "233388",
@@ -36307,7 +36489,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233387",
@@ -36377,7 +36559,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233377",
@@ -36405,7 +36587,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "233376",
@@ -36419,7 +36601,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233376",
@@ -36447,7 +36629,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "233374",
@@ -36461,7 +36643,7 @@
       "lineitemPrice": "44.99",
       "sku": "FML500CR-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 361
+      "inventory": 360
     },
     {
       "name": "233374",
@@ -36475,7 +36657,7 @@
       "lineitemPrice": "9.99",
       "sku": "FI132GEL-BLK-XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 445
+      "inventory": 441
     },
     {
       "name": "233374",
@@ -36545,7 +36727,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "233353",
@@ -36601,7 +36783,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233350",
@@ -36657,7 +36839,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233345",
@@ -36671,7 +36853,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "233345",
@@ -36699,7 +36881,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233343",
@@ -36755,7 +36937,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233331",
@@ -36811,7 +36993,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233330",
@@ -36835,7 +37017,7 @@
       "orderDate": "2026-11-28",
       "financialStatus": "PAID",
       "quantity": 1,
-      "lineitemName": "Vintage - Men\u2019s Plaid Motorcycle flannel Shirt - Green White / L",
+      "lineitemName": "Vintage - Men’s Plaid Motorcycle flannel Shirt - Green White / L",
       "lineitemPrice": "12.99",
       "sku": "FIM418RFNL-GNW-L",
       "fulfillmentStatus": "fulfilled",
@@ -36881,7 +37063,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "233327",
@@ -36965,7 +37147,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233323",
@@ -36989,7 +37171,7 @@
       "orderDate": "2026-11-28",
       "financialStatus": "REFUNDED",
       "quantity": 1,
-      "lineitemName": "Nightstrike Men\u2019s Motorcycle Leather Jacket - BLACK / L",
+      "lineitemName": "Nightstrike Men’s Motorcycle Leather Jacket - BLACK / L",
       "lineitemPrice": "125.0",
       "sku": "FIM275CDMZ-BLK-L",
       "fulfillmentStatus": "fulfilled",
@@ -37007,7 +37189,7 @@
       "lineitemPrice": "4.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999863
+      "inventory": 999862
     },
     {
       "name": "233313",
@@ -37021,7 +37203,7 @@
       "lineitemPrice": "204.99",
       "sku": "FIM208CDLZ-BLK-L",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 24
+      "inventory": 23
     },
     {
       "name": "233309",
@@ -37035,7 +37217,7 @@
       "lineitemPrice": "2.5",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999340
+      "inventory": 999339
     },
     {
       "name": "233309",
@@ -37063,7 +37245,7 @@
       "lineitemPrice": "2.25",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999575
+      "inventory": 999571
     },
     {
       "name": "233307",
@@ -37105,7 +37287,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233305",
@@ -37133,7 +37315,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233301",
@@ -37147,7 +37329,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233301",
@@ -37203,7 +37385,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "233294",
@@ -37217,7 +37399,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233294",
@@ -37231,7 +37413,7 @@
       "lineitemPrice": "104.99",
       "sku": "FIM208CDLZ-OXB-XL",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 80
+      "inventory": 79
     },
     {
       "name": "233293",
@@ -37287,7 +37469,7 @@
       "lineitemPrice": "3.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 999332
+      "inventory": 999331
     },
     {
       "name": "233292",
@@ -37357,7 +37539,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     },
     {
       "name": "233278",
@@ -37413,7 +37595,7 @@
       "lineitemPrice": "2.0",
       "sku": "x-redo",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 998531
+      "inventory": 998525
     },
     {
       "name": "233277",
@@ -37441,7 +37623,7 @@
       "lineitemPrice": "200.0",
       "sku": "",
       "fulfillmentStatus": "unfulfilled",
-      "inventory": -302
+      "inventory": -305
     },
     {
       "name": "233274",
@@ -37497,7 +37679,7 @@
       "lineitemPrice": "34.99",
       "sku": "ARMOR-SET",
       "fulfillmentStatus": "fulfilled",
-      "inventory": 127
+      "inventory": 0
     }
   ]
 }
